@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0f172a;
+  --obsidian: #111827;
+  --gold: #d4af37;
+  --gold-deep: #c59b27;
+  --gold-accessible: #9a7414;
+  --alabaster: #ffffff;
+  --ivory: #f8f7f4;
+  --border-warm: #e6e1d6;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--alabaster);
+  color: var(--navy);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3dc8c 0%, #d4af37 50%, #b58c1b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes kenburns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate3d(-1%, -1%, 0);
+  }
+}
+
+.animate-kenburns {
+  animation: kenburns 7s ease-out forwards;
+}
+
+.perspective-stage {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@keyframes captionFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-caption-in {
+  animation: captionFadeUp 450ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
